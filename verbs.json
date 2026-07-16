@@ -1,0 +1,1963 @@
+[
+  {
+    "verb": "Après",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "acheter",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous achetez vos légumes au marché.",
+        "ja": "あなたは市場で野菜を買います。"
+      }
+    ]
+  },
+  {
+    "verb": "agir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous agissons rapidement en cas d'urgence.",
+        "ja": "私たちは緊急時に素早く行動します。"
+      }
+    ]
+  },
+  {
+    "verb": "aimer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils aiment voyager en été.",
+        "ja": "彼らは夏に旅行するのが好きです。"
+      }
+    ]
+  },
+  {
+    "verb": "aller",
+    "meaning_ja": "",
+    "auxiliary": "être",
+    "present": {},
+    "passe_compose": {
+      "ils": "ils sont allés"
+    },
+    "examples": [
+      {
+        "fr": "Nous allons au marché le samedi.",
+        "ja": "私たちは土曜日に市場へ行きます。"
+      }
+    ]
+  },
+  {
+    "verb": "appeler",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous appelons nos parents chaque dimanche.",
+        "ja": "私たちは毎週日曜日に両親へ電話します。"
+      }
+    ]
+  },
+  {
+    "verb": "apprendre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous apprenez vite les nouveaux mots.",
+        "ja": "あなたは新しい単語を早く覚えます。"
+      }
+    ]
+  },
+  {
+    "verb": "attendre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous attendez le prochain bus.",
+        "ja": "あなたは次のバスを待っています。"
+      }
+    ]
+  },
+  {
+    "verb": "avoir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "elle": "elle a eu"
+    },
+    "examples": [
+      {
+        "fr": "Vous avez une réservation ?",
+        "ja": "予約はありますか？"
+      }
+    ]
+  },
+  {
+    "verb": "boire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous buvez du café sans sucre.",
+        "ja": "あなたは砂糖なしでコーヒーを飲みます。"
+      }
+    ]
+  },
+  {
+    "verb": "chanter",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "chercher",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous cherchez vos clés ?",
+        "ja": "鍵を探していますか？"
+      }
+    ]
+  },
+  {
+    "verb": "choisir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "nous": "nous avons choisi"
+    },
+    "examples": [
+      {
+        "fr": "Vous choisissez toujours le plat du jour.",
+        "ja": "あなたはいつも本日の料理を選びます。"
+      }
+    ]
+  },
+  {
+    "verb": "commencer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous commençons le cours à neuf heures.",
+        "ja": "私たちは9時に授業を始めます。"
+      }
+    ]
+  },
+  {
+    "verb": "comprendre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles comprennent bien la question.",
+        "ja": "彼女たちは質問をよく理解しています。"
+      }
+    ]
+  },
+  {
+    "verb": "conduire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous conduisons prudemment sous la pluie.",
+        "ja": "私たちは雨の中を慎重に運転します。"
+      }
+    ]
+  },
+  {
+    "verb": "connaître",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles connaissent bien ce quartier.",
+        "ja": "彼女たちはこの地区をよく知っています。"
+      }
+    ]
+  },
+  {
+    "verb": "continuer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous continuez malgré la difficulté.",
+        "ja": "あなたは難しくても続けます。"
+      }
+    ]
+  },
+  {
+    "verb": "courir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils courent dans le parc le matin.",
+        "ja": "彼らは朝、公園を走ります。"
+      }
+    ]
+  },
+  {
+    "verb": "craindre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "vous": "vous avez craindu"
+    },
+    "examples": []
+  },
+  {
+    "verb": "croire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "je": "j'ai cru",
+      "ils": "ils ont cru"
+    },
+    "examples": [
+      {
+        "fr": "Vous croyez vraiment cette histoire ?",
+        "ja": "あなたは本当にその話を信じますか？"
+      }
+    ]
+  },
+  {
+    "verb": "cueillir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles cueillent des fleurs dans le jardin.",
+        "ja": "彼女たちは庭で花を摘みます。"
+      }
+    ]
+  },
+  {
+    "verb": "danser",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "descendre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils descendent à la prochaine station.",
+        "ja": "彼らは次の駅で降ります。"
+      }
+    ]
+  },
+  {
+    "verb": "devenir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils deviennent de plus en plus autonomes.",
+        "ja": "彼らはますます自立していきます。"
+      }
+    ]
+  },
+  {
+    "verb": "devoir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "je": "j'ai dû",
+      "vous": "vous avez dû",
+      "ils": "ils ont dû"
+    },
+    "examples": [
+      {
+        "fr": "Vous devez rendre le devoir demain.",
+        "ja": "あなたは明日課題を提出しなければなりません。"
+      }
+    ]
+  },
+  {
+    "verb": "dire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "ils": "ils ont dit",
+      "vous": "vous avez dit"
+    },
+    "examples": [
+      {
+        "fr": "Vous dites toujours la vérité.",
+        "ja": "あなたはいつも真実を言います。"
+      }
+    ]
+  },
+  {
+    "verb": "donner",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "dormir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Les enfants dorment déjà.",
+        "ja": "子どもたちはもう眠っています。"
+      }
+    ]
+  },
+  {
+    "verb": "emprunter",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils empruntent des livres à la bibliothèque.",
+        "ja": "彼らは図書館で本を借ります。"
+      }
+    ]
+  },
+  {
+    "verb": "entendre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous entendons du bruit dehors.",
+        "ja": "私たちは外で物音を聞きます。"
+      }
+    ]
+  },
+  {
+    "verb": "envoyer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils envoient les documents par e-mail.",
+        "ja": "彼らは書類をメールで送ります。"
+      }
+    ]
+  },
+  {
+    "verb": "espérer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous espérez réussir l'examen.",
+        "ja": "あなたは試験に合格することを望んでいます。"
+      }
+    ]
+  },
+  {
+    "verb": "essayer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous essayez une nouvelle méthode.",
+        "ja": "あなたは新しい方法を試します。"
+      }
+    ]
+  },
+  {
+    "verb": "expliquer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous expliquons la règle aux débutants.",
+        "ja": "私たちは初心者に規則を説明します。"
+      }
+    ]
+  },
+  {
+    "verb": "faire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils font du sport après les cours.",
+        "ja": "彼らは授業後にスポーツをします。"
+      }
+    ]
+  },
+  {
+    "verb": "falloir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Il faut partir maintenant.",
+        "ja": "今出発しなければなりません。"
+      }
+    ]
+  },
+  {
+    "verb": "finir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous finissons le travail avant midi.",
+        "ja": "私たちは正午前に仕事を終えます。"
+      }
+    ]
+  },
+  {
+    "verb": "gagner",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils gagnent souvent leurs matchs à domicile.",
+        "ja": "彼らはホーム戦でよく勝ちます。"
+      }
+    ]
+  },
+  {
+    "verb": "grandir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Les enfants grandissent très vite.",
+        "ja": "子どもたちはとても早く成長します。"
+      }
+    ]
+  },
+  {
+    "verb": "lire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "ils": "ils ont lu"
+    },
+    "examples": [
+      {
+        "fr": "Nous lisons le journal chaque matin.",
+        "ja": "私たちは毎朝新聞を読みます。"
+      }
+    ]
+  },
+  {
+    "verb": "manger",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles mangent ensemble à midi.",
+        "ja": "彼女たちは正午に一緒に食事をします。"
+      }
+    ]
+  },
+  {
+    "verb": "mener",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "mettre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "ils": "ils ont mis"
+    },
+    "examples": [
+      {
+        "fr": "Nous mettons la table avant le dîner.",
+        "ja": "私たちは夕食前に食卓を整えます。"
+      }
+    ]
+  },
+  {
+    "verb": "monter",
+    "meaning_ja": "",
+    "auxiliary": "être",
+    "present": {},
+    "passe_compose": {
+      "ils": "ils sont montés",
+      "elle": "elle est montée"
+    },
+    "examples": []
+  },
+  {
+    "verb": "mourir",
+    "meaning_ja": "",
+    "auxiliary": "être",
+    "present": {},
+    "passe_compose": {
+      "elle": "elle est morte"
+    },
+    "examples": [
+      {
+        "fr": "Certaines plantes meurent sans eau.",
+        "ja": "水がないと枯れる植物もあります。"
+      }
+    ]
+  },
+  {
+    "verb": "naître",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Beaucoup d'idées naissent de la discussion.",
+        "ja": "多くのアイデアが議論から生まれます。"
+      }
+    ]
+  },
+  {
+    "verb": "nettoyer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles nettoient la cuisine après le dîner.",
+        "ja": "彼女たちは夕食後に台所を掃除します。"
+      }
+    ]
+  },
+  {
+    "verb": "obtenir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous obtenons de bons résultats.",
+        "ja": "私たちは良い結果を得ます。"
+      }
+    ]
+  },
+  {
+    "verb": "obéir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "je": "j'ai obéi"
+    },
+    "examples": [
+      {
+        "fr": "Nous obéissons aux règles de sécurité.",
+        "ja": "私たちは安全規則に従います。"
+      }
+    ]
+  },
+  {
+    "verb": "offrir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous offrez des fleurs à votre mère.",
+        "ja": "あなたはお母さんに花を贈ります。"
+      }
+    ]
+  },
+  {
+    "verb": "oublier",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous oublions parfois les petits détails.",
+        "ja": "私たちは時々細かいことを忘れます。"
+      }
+    ]
+  },
+  {
+    "verb": "ouvrir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "nous": "nous avons ouvert"
+    },
+    "examples": [
+      {
+        "fr": "Les magasins ouvrent à neuf heures.",
+        "ja": "店は9時に開きます。"
+      }
+    ]
+  },
+  {
+    "verb": "parler",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous parlons français en classe.",
+        "ja": "私たちは授業でフランス語を話します。"
+      }
+    ]
+  },
+  {
+    "verb": "partager",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous partagons les frais du voyage.",
+        "ja": "私たちは旅行費用を分担します。"
+      }
+    ]
+  },
+  {
+    "verb": "partir",
+    "meaning_ja": "",
+    "auxiliary": "être",
+    "present": {},
+    "passe_compose": {
+      "elle": "elle est partie",
+      "ils": "ils sont partis"
+    },
+    "examples": [
+      {
+        "fr": "Vous partez à quelle heure ?",
+        "ja": "あなたは何時に出発しますか？"
+      }
+    ]
+  },
+  {
+    "verb": "passer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "payer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous payons par carte bancaire.",
+        "ja": "私たちはクレジットカードで支払います。"
+      }
+    ]
+  },
+  {
+    "verb": "perdre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles perdent rarement patience.",
+        "ja": "彼女たちはめったに我慢を失いません。"
+      }
+    ]
+  },
+  {
+    "verb": "permettre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ces règles permettent de travailler en sécurité.",
+        "ja": "これらの規則によって安全に作業できます。"
+      }
+    ]
+  },
+  {
+    "verb": "plaire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ce film plaît beaucoup aux étudiants.",
+        "ja": "この映画は学生たちにとても好評です。"
+      }
+    ]
+  },
+  {
+    "verb": "pleuvoir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Il pleut souvent en automne.",
+        "ja": "秋にはよく雨が降ります。"
+      }
+    ]
+  },
+  {
+    "verb": "porter",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous portons des vêtements légers en été.",
+        "ja": "私たちは夏に軽い服を着ます。"
+      }
+    ]
+  },
+  {
+    "verb": "pousser",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "pouvoir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous pouvons commencer maintenant.",
+        "ja": "私たちは今始められます。"
+      }
+    ]
+  },
+  {
+    "verb": "prendre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "je": "j'ai pris"
+    },
+    "examples": [
+      {
+        "fr": "Nous prenons le train de huit heures.",
+        "ja": "私たちは8時の電車に乗ります。"
+      }
+    ]
+  },
+  {
+    "verb": "produire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ces machines produisent beaucoup d'énergie.",
+        "ja": "これらの機械は多くのエネルギーを生み出します。"
+      }
+    ]
+  },
+  {
+    "verb": "protéger",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ces lunettes protègent vos yeux du soleil.",
+        "ja": "この眼鏡は目を日差しから守ります。"
+      }
+    ]
+  },
+  {
+    "verb": "préférer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous préférons rester à la maison.",
+        "ja": "私たちは家にいる方が好きです。"
+      }
+    ]
+  },
+  {
+    "verb": "préparer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles préparent le repas ensemble.",
+        "ja": "彼女たちは一緒に食事を準備します。"
+      }
+    ]
+  },
+  {
+    "verb": "quitter",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles quittent le bureau à six heures.",
+        "ja": "彼女たちは6時に会社を出ます。"
+      }
+    ]
+  },
+  {
+    "verb": "ralentir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous ralentissez près de l'école.",
+        "ja": "あなたは学校の近くで速度を落とします。"
+      }
+    ]
+  },
+  {
+    "verb": "recevoir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "il": "il a reçu"
+    },
+    "examples": [
+      {
+        "fr": "Nous recevons beaucoup de messages.",
+        "ja": "私たちはたくさんのメッセージを受け取ります。"
+      }
+    ]
+  },
+  {
+    "verb": "regarder",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous regardons un film ce soir.",
+        "ja": "私たちは今夜映画を見ます。"
+      }
+    ]
+  },
+  {
+    "verb": "remplir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous remplissez ce formulaire en ligne.",
+        "ja": "あなたはこの用紙をオンラインで記入します。"
+      }
+    ]
+  },
+  {
+    "verb": "rencontrer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous rencontrez souvent vos voisins.",
+        "ja": "あなたはよく近所の人に会います。"
+      }
+    ]
+  },
+  {
+    "verb": "rendre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous rendez les livres demain.",
+        "ja": "あなたは明日本を返します。"
+      }
+    ]
+  },
+  {
+    "verb": "rentrer",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "vous": "vous avez rentré"
+    },
+    "examples": []
+  },
+  {
+    "verb": "rester",
+    "meaning_ja": "",
+    "auxiliary": "être",
+    "present": {},
+    "passe_compose": {
+      "vous": "vous êtes restés"
+    },
+    "examples": []
+  },
+  {
+    "verb": "retrouver",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils retrouvent leurs amis après les cours.",
+        "ja": "彼らは授業後に友達と再会します。"
+      }
+    ]
+  },
+  {
+    "verb": "revenir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous revenez demain matin.",
+        "ja": "あなたは明日の朝戻ってきます。"
+      }
+    ]
+  },
+  {
+    "verb": "rire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous rions souvent ensemble.",
+        "ja": "私たちはよく一緒に笑います。"
+      }
+    ]
+  },
+  {
+    "verb": "rougir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles rougissent quand on les complimente.",
+        "ja": "彼女たちは褒められると顔を赤らめます。"
+      }
+    ]
+  },
+  {
+    "verb": "réfléchir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous réfléchissons avant de répondre.",
+        "ja": "私たちは答える前によく考えます。"
+      }
+    ]
+  },
+  {
+    "verb": "répondre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous répondons à toutes les questions.",
+        "ja": "私たちはすべての質問に答えます。"
+      }
+    ]
+  },
+  {
+    "verb": "réserver",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous réservez une table pour quatre personnes.",
+        "ja": "あなたは4人分の席を予約します。"
+      }
+    ]
+  },
+  {
+    "verb": "réussir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles réussissent grâce à leurs efforts.",
+        "ja": "彼女たちは努力のおかげで成功します。"
+      }
+    ]
+  },
+  {
+    "verb": "s'asseoir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "savoir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "je": "j'ai su"
+    },
+    "examples": [
+      {
+        "fr": "Nous savons déjà la réponse.",
+        "ja": "私たちはすでに答えを知っています。"
+      }
+    ]
+  },
+  {
+    "verb": "se",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "se coucher",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous vous couchez tard le week-end.",
+        "ja": "あなたは週末は遅く寝ます。"
+      }
+    ]
+  },
+  {
+    "verb": "se lever",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous nous levons tôt pendant la semaine.",
+        "ja": "私たちは平日は早く起きます。"
+      }
+    ]
+  },
+  {
+    "verb": "se réveiller",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils se réveillent avant le réveil.",
+        "ja": "彼らは目覚まし時計より前に目を覚まします。"
+      }
+    ]
+  },
+  {
+    "verb": "sentir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous sentons une odeur étrange.",
+        "ja": "私たちは変なにおいを感じます。"
+      }
+    ]
+  },
+  {
+    "verb": "servir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous servez le dîner à huit heures.",
+        "ja": "あなたは8時に夕食を出します。"
+      }
+    ]
+  },
+  {
+    "verb": "sortir",
+    "meaning_ja": "",
+    "auxiliary": "être",
+    "present": {},
+    "passe_compose": {
+      "elle": "elle est sortie",
+      "ils": "ils sont sortis"
+    },
+    "examples": [
+      {
+        "fr": "Nous sortons ensemble ce soir.",
+        "ja": "私たちは今夜一緒に出かけます。"
+      }
+    ]
+  },
+  {
+    "verb": "souffrir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous souffrons beaucoup de la chaleur.",
+        "ja": "私たちは暑さにとても苦しんでいます。"
+      }
+    ]
+  },
+  {
+    "verb": "sourire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles sourient devant la caméra.",
+        "ja": "彼女たちはカメラの前でほほえみます。"
+      }
+    ]
+  },
+  {
+    "verb": "suffire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "je": "j'ai suffiu"
+    },
+    "examples": []
+  },
+  {
+    "verb": "suivre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "il": "il a suivu"
+    },
+    "examples": [
+      {
+        "fr": "Nous suivons un cours de français.",
+        "ja": "私たちはフランス語の授業を受けています。"
+      }
+    ]
+  },
+  {
+    "verb": "tenir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "nous": "nous avons teni"
+    },
+    "examples": [
+      {
+        "fr": "Vous tenez la porte pour moi.",
+        "ja": "あなたは私のためにドアを押さえてくれます。"
+      }
+    ]
+  },
+  {
+    "verb": "tomber",
+    "meaning_ja": "",
+    "auxiliary": "être",
+    "present": {},
+    "passe_compose": {
+      "vous": "vous êtes tombés"
+    },
+    "examples": []
+  },
+  {
+    "verb": "traduire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous traduisez ce texte en japonais.",
+        "ja": "あなたはこの文章を日本語に訳します。"
+      }
+    ]
+  },
+  {
+    "verb": "travailler",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous travaillez dans cette entreprise.",
+        "ja": "あなたはこの会社で働いています。"
+      }
+    ]
+  },
+  {
+    "verb": "trouver",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Nous trouvons cette solution efficace.",
+        "ja": "私たちはこの解決策が効果的だと思います。"
+      }
+    ]
+  },
+  {
+    "verb": "utiliser",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous utilisez cette application chaque jour.",
+        "ja": "あなたは毎日このアプリを使います。"
+      }
+    ]
+  },
+  {
+    "verb": "valoir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "vendre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Ils vendent des produits locaux.",
+        "ja": "彼らは地元の商品を販売します。"
+      }
+    ]
+  },
+  {
+    "verb": "venir",
+    "meaning_ja": "",
+    "auxiliary": "être",
+    "present": {},
+    "passe_compose": {
+      "nous": "nous sommes venus",
+      "elle": "elle est venue",
+      "elles": "elles sont venues"
+    },
+    "examples": [
+      {
+        "fr": "Vous venez souvent ici ?",
+        "ja": "あなたはよくここへ来ますか？"
+      }
+    ]
+  },
+  {
+    "verb": "vivre",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "tu": "tu as vécu",
+      "je": "j'ai vécu"
+    },
+    "examples": [
+      {
+        "fr": "Vous vivez près de la gare.",
+        "ja": "あなたは駅の近くに住んでいます。"
+      }
+    ]
+  },
+  {
+    "verb": "voir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "nous": "nous avons vu"
+    },
+    "examples": [
+      {
+        "fr": "Ils voient la mer depuis la fenêtre.",
+        "ja": "彼らは窓から海が見えます。"
+      }
+    ]
+  },
+  {
+    "verb": "vouloir",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles veulent apprendre le français.",
+        "ja": "彼女たちはフランス語を学びたがっています。"
+      }
+    ]
+  },
+  {
+    "verb": "voyager",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Vous voyagez souvent pour le travail.",
+        "ja": "あなたは仕事でよく旅行します。"
+      }
+    ]
+  },
+  {
+    "verb": "écouter",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": [
+      {
+        "fr": "Elles écoutent de la musique en étudiant.",
+        "ja": "彼女たちは勉強しながら音楽を聴きます。"
+      }
+    ]
+  },
+  {
+    "verb": "écrire",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "nous": "nous avons écrit"
+    },
+    "examples": [
+      {
+        "fr": "Ils écrivent à leurs amis chaque semaine.",
+        "ja": "彼らは毎週友達に手紙を書きます。"
+      }
+    ]
+  },
+  {
+    "verb": "être",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {
+      "ils": "ils ont été",
+      "vous": "vous avez été"
+    },
+    "examples": [
+      {
+        "fr": "Nous sommes prêts pour le départ.",
+        "ja": "私たちは出発の準備ができています。"
+      }
+    ]
+  },
+  {
+    "verb": "〜でいっぱいになる",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "〜について知る",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "もたらす",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "ゆっくりと",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "クラスメイト",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "バッグ",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "ベスト",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "ルール",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "作文",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "使う",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "信じる",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "内気だ",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "冷める",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "冷静だ",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "出る",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "動く",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "募金活動",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "受験する",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "合格する",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "大声で",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "形を成す",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "復習する",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "怒り",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "恐怖",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "意見",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "意見・考え",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "批判する",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "拍手か際する",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "招待客",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "指示",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "授業",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "支持する",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "新人",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "明かりをつける",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "星",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "温まる",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "満足する",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "準備できている",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "火・火事",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "熱",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "狭い",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "疑う",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "発表",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "登録する",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "皿洗いをする",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "目覚まし",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "真実",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "着る",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "祝う",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "終える",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "脱ぐ",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "誠実に",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "課、レッスン",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "謝る",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "閉まっている",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "閉める",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "階段",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  },
+  {
+    "verb": "隠す",
+    "meaning_ja": "",
+    "auxiliary": "avoir",
+    "present": {},
+    "passe_compose": {},
+    "examples": []
+  }
+]
